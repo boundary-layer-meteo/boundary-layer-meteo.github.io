@@ -265,7 +265,7 @@ Therefore, in situations characterized by a stronger gradient, the restoring for
 This leads to higher accelerations and, consequently, higher frequencies.
 Therefore, more stable environments should result in faster oscillations, which are quantified by the Brunt-Väisälä frequencies.
 
-(If the parcel is initially displaced over a height of 100 meters: $\gemafg{\theta_v}{z} &= \frac{1.8\rm\,K}{100\rm\,m}=0.018\rm\,K\,m^{-1}$, the frequency becomes $N=2.43 \cdot 10^{-2}\rm\,s^{-1}$ and the period 41.2 s. The gradient is stronger and thus the restoring force is stronger and therefore the oscillations are faster)
+(If the parcel is initially displaced over a height of 100 meters: $\gemafg{\theta_v}{z} = \frac{1.8\rm\,K}{100\rm\,m}=0.018\rm\,K\,m^{-1}$, the frequency becomes $N=2.43 \cdot 10^{-2}\rm\,s^{-1}$ and the period 41.2 s. The gradient is stronger and thus the restoring force is stronger and therefore the oscillations are faster)
 
 </details>
 

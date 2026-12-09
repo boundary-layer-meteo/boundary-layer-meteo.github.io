@@ -86,7 +86,7 @@ it a incompressible or compressible flow at this point?
 
 ```{hint}
 :class: tip, dropdown
-Divergence of $\bf U = \pafg{U_i}{x_i}$
+Divergence of $\mathbf{U} = \pafg{U_i}{x_i}$
 ```
 
 ```{admonition} Answer
