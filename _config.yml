@@ -2,7 +2,7 @@
 # Learn more at https://jupyterbook.org/customize/config.html
 
 title: Boundary-Layer Meteorology
-author: Chiel van Heerwaarden and Mirjam Tijhuis
+author: Chiel van Heerwaarden, Mirjam Tijhuis and Marloes van Driel
 logo: logo.png
 only_build_toc_files: true
 exclude_patterns: [.venv, _build]

@@ -1,0 +1,87 @@
+# Config for the epub build. Replaces _config.yml (not merged), so keep in sync.
+# Build with:
+#   jupyter-book build . --config _config_epub.yml --builder custom --custom-builder epub
+# Requires dvisvgm, anyfontsize and preview to render equations as SVG.
+#   BasicTeX: sudo tlmgr install dvisvgm anyfontsize preview
+
+title: Boundary-Layer Meteorology
+author: Chiel van Heerwaarden, Mirjam Tijhuis and Marloes van Driel
+logo: logo.png
+only_build_toc_files: true
+exclude_patterns: [.venv, _build, "**.ipynb_checkpoints", README.md]
+
+execute:
+  execute_notebooks: force
+
+bibtex_bibfiles:
+  - references.bib
+
+sphinx:
+  extra_extensions:
+    - sphinx.ext.imgmath
+  config:
+    bibtex_reference_style: author_year
+    project: Boundary-Layer Meteorology
+    version: "1.0"
+    epub_basename: boundary-layer-meteorology
+    epub_title: Boundary-Layer Meteorology
+    epub_author: Chiel van Heerwaarden, Mirjam Tijhuis and Marloes van Driel
+    epub_publisher: Wageningen University
+    epub_copyright: "2026, Chiel van Heerwaarden, Mirjam Tijhuis and Marloes van Driel"
+    epub_show_urls: "no"
+    html_math_renderer: imgmath
+    imgmath_image_format: svg
+    imgmath_font_size: 14
+    imgmath_use_preview: true
+    imgmath_latex_preamble: |
+      \usepackage{amsmath}
+      \usepackage{amssymb}
+      % Macros defined inline in the pages via $\def...$ (MathJax keeps them per page,
+      % imgmath renders each equation separately, so they are repeated here).
+      \def\afg#1#2{\dfrac{{\rm d} #1}{{\rm d} #2}}
+      \def\pafg#1#2{\dfrac{\partial #1}{\partial #2}}
+      \def\gemafg#1#2{\pafg{\overline{#1}}{#2}}
+      \def\fd#1#2{\dfrac{\Delta #1}{\Delta #2}}
+      \def\pd#1#2{\dfrac{\partial #1}{\partial #2}}
+      \def\pdd#1#2{\dfrac{\partial^2 #1}{\partial#2^2}}
+      \def\cp{c_{\mathrm{p}}}
+      \def\Rd{R_{\mathrm{d}}}
+      \def\Rv{R_{\mathrm{v}}}
+      \def\Tv{T_{\mathrm{v}}}
+      \def\Tvbar{\overline{\Tv}}
+      \def\Tvprime{\Tv^\prime}
+      \def\ebar{\overline{e}}
+      \def\pbar{\overline{p}}
+      \def\pprime{p^\prime}
+      \def\qbar{\overline{q}}
+      \def\qbulk{\left< \qbar \right>}
+      \def\rhobar{\overline{\rho}}
+      \def\rhoprime{\rho^\prime}
+      \def\thetabar{\overline{\theta}}
+      \def\thetabulk{\left< \thetabar \right>}
+      \def\th{\hat{t}}
+      \def\uh{\hat{u}}
+      \def\xh{\hat{x}}
+      \def\ubar{\overline{u}}
+      \def\vbar{\overline{v}}
+      \def\wbar{\overline{w}}
+      \def\uibar{\overline{u}_i}
+      \def\ujbar{\overline{u}_j}
+      \def\uprime{u^\prime}
+      \def\vprime{v^\prime}
+      \def\wprime{w^\prime}
+      \def\uiprime{u_i^\prime}
+      \def\ujprime{u_j^\prime}
+      \def\uprimesq{u^{\prime 2}}
+      \def\vprimesq{v^{\prime 2}}
+      \def\wprimesq{w^{\prime 2}}
+      \def\uiprimesq{u_i^{\prime 2}}
+      \def\uiprimesqbar{\overline{u_i^{\prime 2}}}
+      \def\uvar{\overline{u^{\prime 2}}}
+      \def\vvar{\overline{v^{\prime 2}}}
+      \def\wvar{\overline{w^{\prime 2}}}
+      \def\uwflux{\overline{u^\prime w^\prime}}
+      \def\vwflux{\overline{v^\prime w^\prime}}
+      \def\zom{z_{\mathrm{0m}}}
+      \def\lt{<}
+      \def\gt{>}
