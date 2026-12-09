@@ -34,7 +34,7 @@
     <link rel="stylesheet" type="text/css" href="../_static/styles/sphinx-book-theme.css?v=3c74b3bc" />
     <link rel="stylesheet" type="text/css" href="../_static/togglebutton.css?v=9c3e77be" />
     <link rel="stylesheet" type="text/css" href="../_static/copybutton.css?v=76b2166b" />
-    <link rel="stylesheet" type="text/css" href="../_static/mystnb.11b39860a7a0cbfd473a3ad8a317855267ff0bd372690045ca344a6b62be495e.css" />
+    <link rel="stylesheet" type="text/css" href="../_static/mystnb.11b39860a7a0cbfd473a3ad8a317855267ff0bd372690045ca344a6b62be495e.css?v=8cd3d715" />
     <link rel="stylesheet" type="text/css" href="../_static/sphinx-thebe.css?v=4fa983c6" />
     <link rel="stylesheet" type="text/css" href="../_static/sphinx-design.min.css?v=95c83b7e" />
   
@@ -477,9 +477,9 @@ fluxes and surface layer similarity, show that  <span class="math notranslate no
 <p>but also</p>
 <div class="math notranslate nohighlight">
 \[\begin{split}
-\Phi_H &amp;= \frac{\kappa\,z}{\theta_*}\gemafg{\theta}{z} \\
+\Phi_H\left(\frac{z}{L}\right) &amp;= \frac{\kappa\,z}{\theta_*}\gemafg{\theta}{z} \\
 \theta_* &amp;= - \frac{\overline{w'\theta'}}{u_*}\\
-\Phi_H &amp;= - \frac{\kappa\,z\,u_*}{\overline{w'\theta'}}\gemafg{\theta}{z} \\
+\Phi_H\left(\frac{z}{L}\right) &amp;= - \frac{\kappa\,z\,u_*}{\overline{w'\theta'}}\gemafg{\theta}{z} \\
 \overline{w'\theta'} &amp;= - \frac{\kappa\,z\,u_*}{\Phi_H \left(\frac{z}{L}\right)}\gemafg{\theta}{z}
 \end{split}\]</div>
 <p>Therefore,</p>
@@ -498,7 +498,7 @@ The relationships between <span class="math notranslate nohighlight">\(K_{H,M}\)
 \overline{w'q'}~=~-K_Q \pafg{\overline{q}}{z}
 \]</div>
 <p>Knowing that
-<span class="math notranslate nohighlight">\(\Phi_Q~=~\frac{\kappa z}{q_*} \pafg{\overline{q}}{z}\)</span>, show that <span class="math notranslate nohighlight">\(K_Q = \frac{\kappa\,z\,u_*}{\Phi_Q \left(\frac{z}{L}\right)}\)</span></p>
+<span class="math notranslate nohighlight">\(\Phi_Q\left(\frac{z}{L}\right)~=~\frac{\kappa z}{q_*} \pafg{\overline{q}}{z}\)</span>, show that <span class="math notranslate nohighlight">\(K_Q = \frac{\kappa\,z\,u_*}{\Phi_Q \left(\frac{z}{L}\right)}\)</span></p>
 <details>
   <summary>Answer</summary>
 <p>Similar to (a),</p>
@@ -532,7 +532,7 @@ conditions. Discuss the results in terms of mixing-length theory.</p>
 <p>(<span class="math notranslate nohighlight">\(u_*=0.3~m/s,\kappa=0.4\)</span>)</p>
 <details>
   <summary>Answer</summary>
-<p>For this value of <span class="math notranslate nohighlight">\(\frac{z}{L}\)</span> (-1.5), <span class="math notranslate nohighlight">\(\Phi_Q =0.2\)</span>, so <span class="math notranslate nohighlight">\(K_Q=1.8\rm\,m^2\,s^{-1}\)</span>.</p>
+<p>For this value of (<span class="math notranslate nohighlight">\(L=-1.5\)</span>), <span class="math notranslate nohighlight">\(\Phi_Q =0.17\)</span>, so <span class="math notranslate nohighlight">\(K_Q=2.1\rm\,m^2\,s^{-1}\)</span>.</p>
 <p>In case of neutral conditions, <span class="math notranslate nohighlight">\(\Phi_Q=1\)</span>, so <span class="math notranslate nohighlight">\(K_Q=0.36\rm\,m^2\,s^{-1}\)</span>.</p>
 <p>In case of a neutral flow, the eddies are smaller.
 Since the exchange coefficient is a measure of the length scale times a velocity scale (<span class="math notranslate nohighlight">\(K = \cal L \cdot U\)</span>),

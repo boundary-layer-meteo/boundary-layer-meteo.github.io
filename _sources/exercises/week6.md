@@ -21,9 +21,9 @@ $$
 but also
 
 $$
-\Phi_H &= \frac{\kappa\,z}{\theta_*}\gemafg{\theta}{z} \\
+\Phi_H\left(\frac{z}{L}\right) &= \frac{\kappa\,z}{\theta_*}\gemafg{\theta}{z} \\
 \theta_* &= - \frac{\overline{w'\theta'}}{u_*}\\
-\Phi_H &= - \frac{\kappa\,z\,u_*}{\overline{w'\theta'}}\gemafg{\theta}{z} \\
+\Phi_H\left(\frac{z}{L}\right) &= - \frac{\kappa\,z\,u_*}{\overline{w'\theta'}}\gemafg{\theta}{z} \\
 \overline{w'\theta'} &= - \frac{\kappa\,z\,u_*}{\Phi_H \left(\frac{z}{L}\right)}\gemafg{\theta}{z}
 $$
 
@@ -48,7 +48,7 @@ $$
 $$
 
 Knowing that
-$\Phi_Q~=~\frac{\kappa z}{q_*} \pafg{\overline{q}}{z}$, show that $K_Q = \frac{\kappa\,z\,u_*}{\Phi_Q \left(\frac{z}{L}\right)}$
+$\Phi_Q\left(\frac{z}{L}\right)~=~\frac{\kappa z}{q_*} \pafg{\overline{q}}{z}$, show that $K_Q = \frac{\kappa\,z\,u_*}{\Phi_Q \left(\frac{z}{L}\right)}$
 
 <details>
   <summary>Answer</summary>
@@ -93,7 +93,7 @@ conditions. Discuss the results in terms of mixing-length theory.
 <details>
   <summary>Answer</summary>
 
-For this value of $\frac{z}{L}$ (-1.5), $\Phi_Q =0.2$, so $K_Q=1.8\rm\,m^2\,s^{-1}$.
+For this value of ($L=-1.5$), $\Phi_Q =0.17$, so $K_Q=2.1\rm\,m^2\,s^{-1}$.
 
 In case of neutral conditions, $\Phi_Q=1$, so $K_Q=0.36\rm\,m^2\,s^{-1}$.
 
